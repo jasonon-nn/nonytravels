@@ -98,10 +98,26 @@
 
             <li class="destination-card">
                 <article>
-                    <div class="placeholder destination-placeholder"
-                         role="img"
-                         aria-label="Japan photos coming soon">
-                        Photos coming soon
+                    <div class="slideshow"
+                         role="region"
+                         aria-roledescription="carousel"
+                         aria-label="Japan photos"
+                         data-photos="japan"
+                         data-autoplay="hover"
+                         data-interval="2000">
+                        <figure class="slide" aria-roledescription="slide">
+                            <img src="images/japan/sensoji2.jpg"
+                                 alt="Senso-ji Temple in Asakusa, Tokyo, Japan"
+                                 width="1200"
+                                 height="675">
+                        </figure>
+                        <div class="slideshow-controls">
+                            <button type="button" class="slide-prev" aria-label="Previous photo">&larr;</button>
+                            <div class="slide-center">
+                                <p class="slide-count" aria-live="polite"></p>
+                            </div>
+                            <button type="button" class="slide-next" aria-label="Next photo">&rarr;</button>
+                        </div>
                     </div>
                     <div class="destination-body">
                         <h3><a href="japan.html">Japan</a></h3>
@@ -112,11 +128,27 @@
             </li>
 
             <li class="destination-card">
-                <article>
-                    <div class="placeholder destination-placeholder"
-                         role="img"
-                         aria-label="Hong Kong photos coming soon">
-                        Photos coming soon
+                 <article>
+                    <div class="slideshow"
+                         role="region"
+                         aria-roledescription="carousel"
+                         aria-label="Hong Kong photos"
+                         data-photos="hongkong"
+                         data-autoplay="hover"
+                         data-interval="2000">
+                        <figure class="slide" aria-roledescription="slide">
+                            <img src="images/hongkong/central.jpg"
+                                 alt="Skyscrapers and the harbor in Hong Kong's Central district"
+                                 width="1200"
+                                 height="675">
+                        </figure>
+                        <div class="slideshow-controls">
+                            <button type="button" class="slide-prev" aria-label="Previous photo">&larr;</button>
+                            <div class="slide-center">
+                                <p class="slide-count" aria-live="polite"></p>
+                            </div>
+                            <button type="button" class="slide-next" aria-label="Next photo">&rarr;</button>
+                        </div>
                     </div>
                     <div class="destination-body">
                         <h3><a href="hongkong.html">Hong Kong</a></h3>
