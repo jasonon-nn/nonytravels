@@ -106,6 +106,8 @@ const PHOTOS = {
 			{ file: "shibuya.jpg", alt: "Shibuya Crossing in Tokyo with crowds of people" },
 			{ file: "shinsekai.jpg", alt: "Shinsekai district in Osaka with its Tsutenkaku Tower" },
 			{ file: "yasakashrine.jpg", alt: "Yasaka Shrine in Kyoto" },
+			{ file: "owakudani.jpg", alt: "Owakudani volcanic valley with steam vents and sulfur deposits" },
+			{ file: "harajuku.jpg", alt: "Harajuku district in Tokyo with colorful street fashion" },
 		],
 	},
 };

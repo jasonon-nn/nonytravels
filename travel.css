@@ -928,6 +928,7 @@ dialog button:disabled {
 
 
 
+
 /* Destination comparison table */
 
 .destination-comparison {
@@ -948,8 +949,9 @@ dialog button:disabled {
     align-items: center;
     padding: 1.1rem 1.4rem;
     cursor: pointer;
-    font-weight: 600;
-    background: var(--color-surface);
+    font-size: 1.35rem;
+    font-weight: 400;
+    background: var(--color-footer);
     list-style: none;
     transition: background 0.2s ease;
 }
@@ -968,6 +970,7 @@ dialog button:disabled {
 
 .comparison-toggle span {
     font-size: 1.4rem;
+    font-weight: 400;
     transition: transform 0.2s ease;
 }
 
@@ -982,10 +985,11 @@ dialog button:disabled {
 
 .comparison-content h3 {
     margin-bottom: 0.5rem;
+    font-weight: 400;
 }
 
 .comparison-content > p {
-    line-height: 1.6;
+    line-height: 1.7;
     margin-bottom: 1.25rem;
 }
 
@@ -1002,14 +1006,15 @@ dialog button:disabled {
     border-collapse: separate;
     border-spacing: 0;
     text-align: left;
-    line-height: 1.6;
-    font-size: 0.9rem;
+    line-height: 1.7;
+    font-size: 1rem;
 }
 
 .comparison-table caption {
     text-align: left;
     padding: 0.8rem 1rem;
-    font-size: 0.8rem;
+    font-size: 0.9rem;
+    font-weight: 400;
     color: var(--color-muted);
     caption-side: bottom;
 }
@@ -1023,9 +1028,9 @@ dialog button:disabled {
 }
 
 .comparison-table thead th {
-    background: var(--color-surface);
-    font-weight: 600;
-    font-size: 0.95rem;
+    background: var(--color-footer);
+    font-weight: 400;
+    font-size: 1.05rem;
     text-align: center;
     vertical-align: middle;
 }
@@ -1036,8 +1041,8 @@ dialog button:disabled {
 
 .comparison-table tbody th {
     min-width: 145px;
-    font-weight: 500;
-    background: var(--color-surface);
+    font-weight: 400;
+    background: var(--color-footer);
 }
 
 .comparison-table tbody td {
@@ -1045,7 +1050,7 @@ dialog button:disabled {
 }
 
 .comparison-table tbody tr:nth-child(even) td {
-    background: color-mix(in srgb, var(--color-surface) 65%, transparent);
+    background: color-mix(in srgb, var(--color-footer) 65%, transparent);
 }
 
 .comparison-table tbody tr:hover td {
@@ -1064,8 +1069,8 @@ dialog button:disabled {
 
 .comparison-note {
     margin-top: 1rem;
-    font-size: 0.85rem;
-    line-height: 1.5;
+    font-size: 0.9rem;
+    line-height: 1.6;
     color: var(--color-muted);
 }
 
@@ -1075,7 +1080,7 @@ dialog button:disabled {
     }
 
     .comparison-table {
-        font-size: 0.85rem;
+        font-size: 0.95rem;
     }
 
     .comparison-table th,
@@ -1083,7 +1088,6 @@ dialog button:disabled {
         padding: 0.8rem;
     }
 }
-
 
 
 /* ---------- Destination cards ---------- */
@@ -1373,6 +1377,27 @@ dialog button:disabled {
     .food-card,
     .accommodation-card,
     .info-panel {
+        padding: 1rem;
+    }
+}
+
+/* Attraction introduction panels */
+
+.attraction-intro {
+    margin: 0.75rem 0 1rem;
+    padding: 1.25rem 1.5rem;
+    border-left: 3px solid var(--color-primary);
+    border-radius: 0 8px 8px 0;
+    background-color: var(--color-footer);
+}
+
+.attraction-intro p {
+    line-height: 1.8;
+    color: var(--color-muted);
+}
+
+@media (max-width: 600px) {
+    .attraction-intro {
         padding: 1rem;
     }
 }
