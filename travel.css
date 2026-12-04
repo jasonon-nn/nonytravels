@@ -871,10 +871,15 @@ dialog button:disabled {
 }
 
 @media (max-width: 800px) {
-	.page-layout {
-		grid-template-columns: 1fr;
-		gap: 1.5rem;
-	}
+    .page-layout {
+        grid-template-columns: minmax(0, 1fr);
+        min-width: 0;
+        gap: 1.5rem;
+    }
+
+    .page-content {
+        min-width: 0;
+    }
 
 	.page-nav {
 		position: static;
