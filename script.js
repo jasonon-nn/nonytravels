@@ -79,6 +79,7 @@ const PHOTOS = {
 			{file: "wongtaisintemple.jpg", alt: "The Wong Tai Sin Temple complex" },
 			{file: "ladiesmarket.jpg", alt: "Stalls and shoppers at Ladies Market in Mong Kok" },
 			{file: "centralescalators.jpg", alt: "The Central Mid-Levels Escalators in Hong Kong" },
+			{file: "gardenview.jpg", alt: "The Garden View Hotel in Hong Kong" },
 		],
 	},
 	japan: {
