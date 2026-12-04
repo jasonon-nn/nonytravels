@@ -94,7 +94,7 @@ const PHOTOS = {
 			{ file: "fushimiinari1.jpg", alt: "The torii gates of Fushimi Inari Taisha in Kyoto" },
 			{ file: "fushimiinari2.jpg", alt: "Another view of the torii gates at Fushimi Inari Taisha" },
 			{ file: "ginza.jpg", alt: "Ginza shopping district in Tokyo" },
-			{ file: "gotokuki.jpg", alt: "Gotokuji Temple in Tokyo, known for its lucky cat statues" },
+			{ file: "gotokuji.jpg", alt: "Gotokuji Temple in Tokyo, known for its lucky cat statues" },
 			{ file: "kinkakuji.jpg", alt: "Kinkaku-ji, the Golden Pavilion in Kyoto" },
 			{ file: "kiyomizu1.jpg", alt: "Kiyomizu-dera Temple in Kyoto" },
 			{ file: "kiyomizu2.jpg", alt: "Another view of Kiyomizu-dera Temple in Kyoto" },
